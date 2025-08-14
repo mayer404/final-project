@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+  .header {
+            padding: 15px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .logo img {
+            height: 40px;
+        }
+        .contact-info {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .contact-info :hover{
+            color: red;
+        }
+        .contact-info .bi {
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+        .search-bar {
+            background-color: rgb(220, 218, 218);
+            border-radius: 5px;
+            padding: 5px;
+        }
+        .search-bar .form-select {
+            background-color: transparent;
+            border: none;
+            width: 70px;
+            cursor: pointer;
+        }
+        .search-bar .form-control {
+            background-color: transparent;
+            border: none;
+        }
+        .search-bar .input-group-text {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .user-actions .nav-link {
+            display: flex;
+            align-items: center;
+            color: #000;
+            position: relative;
+        }
+        .nav-link:hover{
+            color:red;
+        }
+        .user-actions .nav-link .bi {
+            font-size: 1.5rem;
+            margin-right: 5px;
+        }
+        .user-actions .nav-link .badge {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            font-size: 0.75rem;
+        }
+        .dropdown-toggle::after {
+            display: none;
+        }
+
+          .nav-link {
+            padding: 10px 15px;
+            color: black;
+            font-weight: 500;
+            font-size:14px;
+        }
+
+         .contact-container {
+            padding: 50px ;
+            text-align: center;
+        }
+        .contact-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .contact-info{
+            color:rgb(88, 88, 88);
+        }
+        .contact-info a {
+            text-decoration: underline;
+            color: black;
+        }
+        .social-icons a {
+            font-size: 1rem;
+            color: black;
+            margin: 10px;
+        }
+        .live-chat-link {
+            position: relative;
+            padding-left: 20px;
+        }
+        .live-chat-link::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-40%);
+            width: 8px;
+            height: 8px;
+            background-color: #28a745;
+            border-radius: 50%;
+        }
+
+
+
+          .nav-link {
+            padding: 10px 15px;
+            color: black;
+            font-weight: 500;
+            font-size:14px;
+        }
+
+        .nav-link:hover {
+            color: red;
+        }
+
+        .navbar {
+            border-bottom: 1px solid rgb(227, 226, 226);
+        }
+
+        .dropdown-toggle::after {
+            margin-left: 0.5rem;
+            margin-right: 3rem;
+        }
+ 
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .bg-cover {
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .left {
+      height: 560px;
+      background-image: url(5.jpg);
+      display: flex;
+      align-items: center;
+      padding-left: 30px;
+      color: white;
+      position: relative;
+    }
+
+    .left-content {
+      position: relative;
+      z-index: 2;
+      max-width: 400px;
+    }
+
+    .left-content h1 {
+      font-weight: bold;
+    }
+
+    .right-banner {
+      height: 280px;
+      background-color: #f8f9fa;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .right-banner img {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: auto;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .right-banner .text {
+      position: relative;
+      z-index: 2;
+      padding-top: 85px;
+    }
+
+    .feature i {
+      font-size: 30px;
+      color: #000;
+    }
+     .category-icon {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #f8f8f8;
+      padding: 15px;
+    }
+    .category-title {
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .banner {
+      border: 1px solid #000;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .discount {
+      background-color: red;
+      color: #fff;
+      padding: 3px 6px;
+      font-size: 12px;
+      border-radius: 4px;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .product-card {
+      border: 1px solid #eee;
+      border-radius: 5px;
+      padding: 10px;
+      position: relative;
+      height: 100%;
+    }
+    .product-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: gray;
+      font-size: 14px;
+    }
+    .stars {
+      color: gold;
+      font-size: 14px;
+    }
+    .banner2 img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .arrival{
+      display: flex;
+    }
+    .left-arrival{
+      margin-right: 250px;
+    }
+    .product-card2 {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .product-card2:hover {
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+    .product2-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .hot-badge {
+      background-color: red;
+      color: white;
+      font-size: 12px;
+      padding: 5px 8px;
+      border-radius: 4px;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .star-rating {
+      color: gold;
+    }
+    .product-slide {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding: 30px;
+      background-color: #f8f9fa;
+      border-radius: 10px;
+    }
+    .discount-badge {
+      background-color: red;
+      color: white;
+      font-weight: bold;
+      border-radius: 50%;
+      padding: 15px 10px;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 14px;
+    }
+    .product-image {
+      position: relative;
+      flex: 1;
+      text-align: center;
+    }
+    .product-image img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .product-details {
+      flex: 1;
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.05);
+    }
+    .product-details ul {
+      padding-left: 20px;
+    }
+    .product-details .price {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .product-details .old-price {
+      text-decoration: line-through;
+      color: gray;
+      font-size: 14px;
+    }
+    .color-options img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 5px;
+      border: 1px solid #ddd;
+      cursor: pointer;
+    }
+    /* Product Cards */
+    .product-card3 {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .product-card3:hover {
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+    .product-img3 {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .badge-custom {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 5px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      color: white;
+    }
+    .badge-hot { background-color: red; }
+    .badge-discount { background-color: #ff9900; }
+    .star-rating { color: gold; }
+
+    .blog-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .blog-meta {
+      font-size: 12px;
+      color: gray;
+      margin-top: 10px;
+    }
+    .blog-title {
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 5px;
+    }
+    .blog-desc {
+      font-size: 14px;
+      color: #666;
+      margin: 10px 0;
+    }
+    .read-more-btn {
+      border: 1px solid black;
+      background: none;
+      padding: 5px 15px;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+    .read-more-btn:hover {
+      background: black;
+      color: white;
+    }
+    /* Search Section */
+    .search-section {
+      background-color: #f8f9fa;
+      padding: 40px 0;
+      text-align: center;
+    }
+    .search-box {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+    }
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 5px 0 0 5px;
+      border: 1px solid #ccc;
+    }
+    .search-box button {
+      border-radius: 0 5px 5px 0;
+      border: none;
+      background: black;
+      color: white;
+      padding: 0 20px;
+    }
+    .tags a {
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+      margin: 5px 10px;
+      display: inline-block;
+    }
+    .tags a:hover {
+      text-decoration: underline;
+    }
+     .footer-dark {
+            background-color: rgb(26, 25, 25);
+            color: rgb(209, 208, 208);
+            padding: 50px ;
+            font-size: 0.9rem;
+        }
+        .footer-dark a {
+            color: rgb(209, 208, 208);
+            text-decoration: none;
+        }
+        .footer-dark a:hover {
+            color: red;
+        }
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: rgb(209, 208, 208);
+            margin-bottom: 20px;
+        }
+        .footer-contact-info p {
+            margin-bottom: 5px;
+        }
+        .footer-contact-info h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        .footer-heading {
+            color: rgb(209, 208, 208);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .footer-links li {
+            list-style: none;
+            margin-bottom: 10px;
+        }
+        .mt-4:hover{
+            color:red;
+            cursor:pointer;
+        }
+        .social-icons a {
+            font-size: 1.5rem;
+            margin-right: 8px;
+            color: #ccc;
+        }
+        .social-icons a:hover {
+            color: red;
+        }
+        .newsletter-input {
+            background-color: rgb(26, 25, 25);
+            border: 1px solid #555;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            width: calc(100% - 40px);
+        }
+        .newsletter-input::placeholder {
+            color: #888;
+        }
+        .newsletter-button {
+            background-color: transparent;
+            border: none;
+            color: rgb(227, 226, 226);
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .footer-bottom-section {
+            background-color: rgb(26, 25, 25);
+            padding: 20px ;
+            border: 1px solid rgb(212, 211, 211);
+        }
+        .support-box {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .support-box i {
+            font-size: 2rem;
+            margin-right: 15px;
+            color: white;
+        }
+        .support-box h5 {
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            margin: 0;
+        }
+        .support-box a {
+            font-weight: 400;
+            color: white;
+            text-decoration: underline;
+        }
+        .support-box a:hover {
+            color: #fff;
+        }
+        .footer-copyright {
+            background-color: black;
+            padding: 15px 0;
+            color: #ccc;
+            font-size: 0.8rem;
+        }
+        .payment-icons img {
+            height: 30px;
+            margin-left: 5px;
+        }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            
+            <div class="col-auto">
+                <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-dark text-decoration-none logo">
+                    <h1 class="fw-bold mb-0">Merto</h1>
+                </a>
+            </div>
+
+            <div class="col-auto d-none d-md-block">
+                <div class="contact-info">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                        <h6 class="fw-bold d-block">Contact us 24/7</h6>
+                        <span class="fw-bold d-block">(+92) 3942 7879</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <form class="d-flex">
+                    <div class="input-group search-bar rounded-pill overflow-hidden">
+                        <select class="form-select" aria-label="All Categories">
+                            <option selected>All Categories</option>
+                            <option value="1">AutoPart</option>
+                            <option value="2">accessorie</option>
+                            <option value="3">Car care</option>
+                            <option value="4">Car electronics</option>
+                            <option value="5">Equipement</option>
+                            <option value="6">Lights</option>
+                            <option value="7">Oils & Fluids</option>
+                            <option value="8">Tires</option>
+                            <option value="9">Wheels</option>
+                            <option value="10">Beauty & Health</option>
+                            <option value="11">Bags & Cases</option>
+                            <option value="12">BB Creams</option>
+                            <option value="13">Both & Body</option>
+                            <option value="14">Brushes & Tools</option>
+                            <option value="15">Hair Care</option>
+                            <option value="16">LipStick</option>
+                            <option value="17">Makeup</option>
+                            <option value="18">Makeup plaattes</option>
+                            <option value="19">Mascra</option>
+                            <option value="20">Mask</option>
+                            <option value="21">Nail care</option>
+                            <option value="22">skincare</option>
+                            <option value="23">Toner</option>
+                            <option value="24">Electronic</option>
+                            <option value="25">Apple</option>
+                            <option value="26">Camera</option>
+                            <option value="27">Controller</option>
+                            <option value="28">Headphones</option>
+                            <option value="29">Smartwatch</option>
+                            <option value="30">Speaker</option>
+                            <option value="31">Fashion</option>
+                            <option value="32">Men</option>
+                            <option value="33">Accessories</option>
+                            <option value="34">Hoodies</option>
+                            <option value="35">Jackets & Coats</option>
+                            <option value="36">Polo Shirts</option>
+                            <option value="37">Shirts</option>
+                            <option value="38">Shoes</option>
+                            <option value="39">Women</option>
+                            <option value="40">Accessories</option>
+                            <option value="41">Dress</option>
+                            <option value="42">Shirst</option>
+                            <option value="43">Shoes</option>
+                            <option value="44">Shorts</option>
+                            <option value="45">Skirts</option>
+                            <option value="46">Tops</option>
+                            <option value="47">Game Accessories</option>
+                            <option value="48">Home & Decor</option>
+                            <option value="49">Beds</option>
+                            <option value="50">Bookcase</option>
+                            <option value="51">Cabinets</option>
+                            <option value="52">Chairs</option>
+                            <option value="53">Fireplaces</option>
+                            <option value="54">Lighting</option>
+                            <option value="55">Mirrors & Clocks</option>
+                            <option value="56">Office Furniture</option>
+                            <option value="57">Outdoor</option>
+                            <option value="58">Rugs</option>
+                            <option value="59">Sectionals</option>
+                            <option value="60">Safas</option>
+                            <option value="61">Tables</option>
+                            <option value="62">Wall Decor</option>
+                            <option value="63">Laptop & Computer</option>
+                            <option value="64">Computer</option>
+                            <option value="65">All In One</option>
+                            <option value="66">Laptop</option>
+                            <option value="67">Macbook</option>
+                            <option value="68">MSI</option>
+                            <option value="69">Phones & Tablet</option>
+                            <option value="70">Accessories</option>
+                            <option value="71">Apple</option>
+                            <option value="72">Huawei</option>
+                            <option value="73">Oppo</option>
+                            <option value="74">Realme</option>
+                            <option value="75">Samsung</option>
+                            <option value="76">Smartphone</option>
+                            <option value="77">Tablet</option>
+                            <option value="78">Xiaomi</option>
+                            <option value="79">TV, Audio-Video</option>
+                        </select>
+                        <input type="text" class="form-control" placeholder="Search for products" aria-label="Search for products">
+                         
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+                    </div>
+                </form>
+            </div>
+
+            <div class="col-auto">
+                <ul class="nav justify-content-end user-actions">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="flag eng.png" alt="" width="20" class="me-2">
+                            <span>English</span>
+                            <i class="bi bi-chevron-down ms-1"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">español</a></li>
+                            <li><a class="dropdown-item" href="#">français</a></li>
+                            <li><a class="dropdown-item" href="#">Português</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span>USD</span>
+                            <i class="bi bi-chevron-down ms-1"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">EUR</a></li>
+                            <li><a class="dropdown-item" href="#">BRL</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-person"></i>
+                            <span>Account</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-heart"></i>
+                            <span class="badge rounded-pill bg-danger">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-cart"></i>
+                            <span class="badge rounded-pill bg-danger">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+
+
+<nav class="navbar navbar-expand-lg bg-white">
+    <div class="container-fluid">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item d-flex align-items-center">
+                <a class="nav-link" href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-2" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+                    </svg>
+                    SHOP BY CATEGORIES
+                </a>
+            </li>
+        </ul>
+        <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Homepages
+                </a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Categories
+                </a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Products
+                </a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Pages
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">About us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item d-flex align-items-center">
+                <a class="nav-link" href="#">
+                    <i class="fa-solid fa-ticket"></i>
+                    Best Discount
+                </a>
+            </li>
+            <li class="nav-item dropdown ms-4">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Recently viewed
+                </a>
+
+            </li>
+        </ul>
+    </div>
+</nav>
+
+
+<div class="banner-home">
+  <div class="row g-3">
+    <div class="col-lg-8">
+      <div class="left bg-cover">
+        <div class="left-content">
+          <p class="mb-1">Up To 40% off</p>
+          <h1>Body Lotion<br>spf lab 50+<br>PA++++</h1>
+          <a href="#" class="btn btn-light mt-3 fw-bold">SHOP NOW</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 d-flex flex-column gap-3">
+      <div class="right-banner">
+        <div class="text">
+          <small class="text-uppercase fw-semibold">Black Friday</small>
+          <h4 class="fw-bold">Big Sale Eyeshadow</h4>
+          <p class="small">Over +100 items</p>
+          <a href="#" class="btn btn-dark btn-sm mt-2">SHOP NOW</a>
+        </div>
+        <img src="6.jpg" alt="Eyeshadow">
+      </div>
+
+      <div class="right-banner">
+        <div class="text">
+          <small class="text-uppercase fw-semibold">New Collection</small>
+          <h4 class="fw-bold">Puffer Jacket 30% off</h4>
+          <p class="small">Best jacket in year</p>
+          <span class="badge bg-danger fs-6">$29</span>
+          <a href="#" class="btn btn-dark btn-sm mt-2">SHOP NOW</a>
+        </div>
+        <img src="7.jpg" alt="Jacket">
+      </div>
+    </div>
+  </div>
+
+
+  <div class="row text-center mt-4 g-4">
+    <div class="col-md-3">
+      <i class="fas fa-shipping-fast"></i>
+      <h6>Fast, Free Shipping</h6>
+      <p>On order over $50</p>
+    </div>
+    <div class="col-md-3">
+      <i class="far fa-clock"></i>
+      <h6>Next Day Delivery</h6>
+      <p>Free – spend over $99</p>
+    </div>
+    <div class="col-md-3">
+      <i class="fas fa-tags"></i>
+      <h6>Low Price Guarantee</h6>
+      <p>We offer competitive prices</p>
+    </div>
+    <div class="col-md-3">
+      <i class="fas fa-check-circle"></i>
+      <h6>Quality Guarantee</h6>
+      <p>We Guarantee Our Products</p>
+    </div>
+  </div>
+</div>
+<div class="container my-4">
+
+  <!-- Categories -->
+  <div class="row text-center mb-4">
+    <div class="col">
+      <img src="11.jpg" class="category-icon" alt="Fashion">
+      <div class="category-title">Fashion</div>
+    </div>
+    <div class="col">
+      <img src="12.jpg" class="category-icon" alt="Headphones">
+      <div class="category-title">Headphones</div>
+    </div>
+    <div class="col">
+      <img src="13.jpg" class="category-icon" alt="HandBags">
+      <div class="category-title">HandBags</div>
+    </div>
+    <div class="col">
+      <img src="14.jpg" class="category-icon" alt="Smartphone">
+      <div class="category-title">Smartphone</div>
+    </div>
+    <div class="col">
+      <img src="15.jpg" class="category-icon" alt="Home & Decor">
+      <div class="category-title">Home & Decor</div>
+    </div>
+    <div class="col">
+      <img src="16.jpg" class="category-icon" alt="Makeup">
+      <div class="category-title">Makeup</div>
+    </div>
+    <div class="col">
+      <img src="17.jpg" class="category-icon" alt="Autopart">
+      <div class="category-title">Autopart</div>
+    </div>
+    <div class="col">
+      <img src="18.jpg" class="category-icon" alt="Laptop & Computer">
+      <div class="category-title">Laptop & Computer</div>
+    </div>
+  </div>
+
+
+  <div class="banner mb-4">
+    Super discount for your <b>first purchase</b> <span style="color:red;">COUPON25</span> Use discount code in the checkout!
+  </div>
+
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h4>Flash Deals</h4>
+    <div>
+      Ends in <b>00 : 37 : 44</b> | <a href="#">See All Products</a>
+    </div>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-3">
+      <div class="product-card">
+        <span class="discount">-35%</span>
+        <img src="21.jpg" alt="Laptop">
+        <h6 class="mt-2">Laptop Asus Vivobook i5</h6>
+        <p><b>$999</b> <span class="old-price">$1536</span></p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+    <div class="col-md-2">
+      <div class="product-card">
+        <span class="discount">-6%</span>
+        <img src="22.jpg" alt="Apple Watch">
+        <h6 class="mt-2">Apple Watch Series 9</h6>
+        <p><b>$890</b> <span class="old-price">$950</span></p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+    <div class="col-md-2">
+      <div class="product-card">
+        <span class="discount">-8%</span>
+        <img src="23.jpg" alt="Trolley">
+        <h6 class="mt-2">Hydraulic Trolley</h6>
+        <p><b>$767</b> <span class="old-price">$837</span></p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+    <div class="col-md-2">
+      <div class="product-card">
+        <span class="discount">-33%</span>
+        <img src="24.jpg" alt="Clock">
+        <h6 class="mt-2">Wall Clock</h6>
+        <p><b>$50</b> <span class="old-price">$75</span></p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="product-card">
+        <span class="discount">-37%</span>
+        <img src="25.jpg" alt="Makeup Powder">
+        <h6 class="mt-2">Face Powder</h6>
+        <p><b>$9</b> <span class="old-price">$14</span></p>
+        <div class="stars">★★★★☆</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="container my-4">
+
+
+  <div class="row g-3 banner2">
+    <div class="col-md-4 row g-3">
+      <img src="31.jpg" alt="Banner 1">
+    </div>
+    <div class="col-md-4 row g-3">
+      <img src="32.jpg" alt="Banner 2">
+    </div>
+    <div class="col-md-4 row g-3">
+      <img src="33.jpg" alt="Banner 3">
+    </div>
+  </div>
+
+  <!-- New Arrivals -->
+  <div class="arrival my-4">
+    <div class="left-arrival"><h3>New arrivals</h3></div>
+    <div class="right-arrival">
+    <ul class="nav nav-pills">
+      <li class="nav-item"><a class="nav-link active" href="#">Fashion</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Phone & Tablet</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Home & Decor</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Beauty & Health</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">See All Products</a></li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2 position-relative">
+        <span class="hot-badge">HOT</span>
+        <img src="34.jpg" class="product2-img" alt="">
+        <h6 class="mt-2">Nike Air Max Unisex Shoes</h6>
+        <p>$148</p>
+        <div class="star-rating">★★★★★</div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2">
+        <img src="35.jpg" class="product2-img" alt="">
+        <h6>100% UV Protected Sunglasses</h6>
+        <p>$123</p>
+        <div class="star-rating">★★★★☆</div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2">
+        <img src="36.jpg" class="product2-img" alt="">
+        <h6>LV Women Leather Accent Denim Mini Skirt</h6>
+        <p>$1,390</p>
+        <div class="star-rating">★★★★★</div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2">
+        <img src="37.jpg" class="product2-img" alt="">
+        <h6>A Different Christmas Knit Sweater</h6>
+        <p>$50 - $65</p>
+        <div class="star-rating">★★★★☆</div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2">
+        <img src="38.jpg" class="product2-img" alt="">
+        <h6>Winter New Jacket Loose Retro American Campus</h6>
+        <p>$160</p>
+        <div class="star-rating">★★★★★</div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-4 col-lg-4">
+      <div class="product-card2">
+        <img src="39.jpg" class="product2-img" alt="">
+        <h6>Winter Hats with Top Ball Custom Design</h6>
+        <p>$17</p>
+        <div class="star-rating">★★★★☆</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="container my-4">
+
+  <!-- Slider -->
+  <div class="product-slide">
+    <div class="product-image">
+      <span class="discount-badge">-30%</span>
+      <img src="41.jpg" alt="Product">
+    </div>
+    <div class="product-details">
+      <h4>Athletics Embroidered Relaxed Hoodie</h4>
+      <ul>
+        <li>64% cotton, 36% polyester</li>
+        <li>Do not dry clean</li>
+        <li>Machine wash</li>
+      </ul>
+      <p class="price">$89 <span class="old-price">$120</span></p>
+      <div class="color-options">
+        <img src="41.jpg" alt="">
+        <img src="42.jpg" alt="">
+        <img src="43.jpg" alt="">
+        <img src="44.jpg" alt="">
+      </div>
+      <button class="btn btn-dark mt-3">BUY NOW</button>
+    </div>
+  </div>
+
+  <!-- Best Selling -->
+  <div class="d-flex justify-content-between align-items-center mt-5 mb-3">
+    <h4>Best Selling</h4>
+    <a href="#">See All Products</a>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-4 col-lg-2 row g-3">
+      <div class="product-card3 position-relative">
+        <span class="badge-custom badge-hot">HOT</span>
+        <img src="34.jpg" class="product-img3" alt="">
+        <h6 class="mt-2">Nike Air Max Unisex Shoes</h6>
+        <p>$148</p>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4 col-lg-2 row g-3">
+      <div class="product-card3">
+        <img src="36.jpg" class="product-img3" alt="">
+        <h6>LV Women Leather Accent Denim Mini Skirt</h6>
+        <p>$1,390</p>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4 col-lg-3 row g-3">
+      <div class="product-card3 position-relative">
+        <span class="badge-custom badge-discount">-17%</span>
+        <img src="45.jpg" class="product-img3" alt="">
+        <h6>High-Performance Carbon Fiber Wheels</h6>
+        <p>$499 <span class="old-price">$599</span></p>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4 col-lg-3 row g-3">
+      <div class="product-card3 position-relative">
+        <span class="badge-custom badge-discount">-6%</span>
+        <img src="23.jpg" class="product-img3" alt="">
+        <h6>TOOLS 34 Low Profile Hydraulic Trolley</h6>
+        <p>$767 <span class="old-price">$837</span></p>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4 col-lg-2 row g-3">
+      <div class="product-card3">
+        <img src="46.jpg" class="product-img3" alt="">
+        <h6>Apple MacBook Air M1 8GB RAM</h6>
+        <p>$572</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="container my-5">
+  <h5 class="mb-4">From Our Blog</h5>
+  <div class="row g-4">
+
+    <!-- Blog 1 -->
+    <div class="col-md-4">
+      <div class="blog-card">
+        <img src="47.jpg" alt="Blog 1">
+        <div class="blog-meta">BEAUTY & FASHION — By Myual Mina</div>
+        <div class="blog-title">Weekday Outfit Inspiration for All Occasions</div>
+        <div class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi at sodales.</div>
+        <button class="read-more-btn">READ MORE</button>
+      </div>
+    </div>
+
+    <!-- Blog 2 -->
+    <div class="col-md-4">
+      <div class="blog-card">
+        <img src="48.jpg" alt="Blog 2">
+        <div class="blog-meta">COSMETICS — By Myual Mina</div>
+        <div class="blog-title">100% Pure & Natural Sage Essential Oil</div>
+        <div class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi at sodales.</div>
+        <button class="read-more-btn">READ MORE</button>
+      </div>
+    </div>
+
+    <!-- Blog 3 -->
+    <div class="col-md-4">
+      <div class="blog-card">
+        <img src="49.jpg" alt="Blog 3">
+        <div class="blog-meta">ELECTRONICS — By Myual Mina</div>
+        <div class="blog-title">Tips for Cleaning Desktop & Laptop</div>
+        <div class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec porta et nisi at sodales.</div>
+        <button class="read-more-btn">READ MORE</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Search Section -->
+<div class="search-section">
+  <h5>Looking for something else?</h5>
+  <div class="search-box mt-3">
+    <input type="text" placeholder="Search for products...">
+    <button type="button">&#128269;</button>
+  </div>
+  <div class="tags mt-4">
+    <a href="#">smartphone</a>
+    <a href="#">tablet</a>
+    <a href="#">controller</a>
+    <a href="#">furniture</a>
+    <a href="#">laptop</a>
+    <a href="#">playstation</a>
+    <a href="#">womens fashion</a>
+    <a href="#">home & decor</a>
+    <a href="#">camera</a>
+  </div>
+</div>
+
+<footer class="footer-dark">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <h3 class="footer-logo">Merto</h3>
+                <div class="footer-contact-info">
+                    <p class="mt-2"><i class="fa-solid fa-location-dot"></i>29 SE 2nd Ave, Miami</p>
+                    <p>Florida 33131, United States</p>
+                    <p class="mt-3"><i class="fa-solid fa-envelope"></i> info@example.com</p>
+                    <h4 class="mt-4"> (+92) 3942 7879</h4>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5 class="footer-heading">SHOPPING</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Shop by Brand</a></li>
+                    <li><a href="#">Offers</a></li>
+                    <li><a href="#">Track order</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5 class="footer-heading">INFOMATION</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5 class="footer-heading">ACCOUNT</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Cart</a></li>
+                    <li><a href="#">My account</a></li>
+                    <li><a href="#">My orders</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                    <li><a href="#">Affiliate Program</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5 class="footer-heading">Let's keep in touch</h5>
+                <div class="input-group mb-3">
+                    <input type="email" class="form-control newsletter-input" placeholder="enter your email address" aria-label="Recipient's username" aria-describedby="button-addon2">
+                    <button class="btn btn-outline-secondary newsletter-button" type="button" id="button-addon2"><i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="social-icons mt-4">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-solid fa-x"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="footer-bottom-section">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="support-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h5>Didn’t find what you were looking for?</h5>
+                        <a href="#">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="support-box">
+                    <i class="fa-regular fa-face-smile"></i>
+                    <div>
+                        <h5>How can we help you today?</h5>
+                        <a href="#">Help Center</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="support-box">
+                    <i class="fa-solid fa-circle-notch"></i>
+                    <div>
+                        <h5>We’d love to hear what you think!</h5>
+                        <a href="#">Give Feedback</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer-copyright">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center flex-wrap">
+            <p class="mb-0">Copyright © Merto. All Rights Reserved</p>
+            <div class="payment-icons">
+                <img src="paypal.webp" alt="">
+                <img src="apple pay.png" alt="">
+                <img src="visaa.avif" alt="">
+                <img src="discovery.png" alt="">
+                <img src="jcb.png" alt="">
+                <img src="pay.png" alt="">
+                <img src="american express.png" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

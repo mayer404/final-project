@@ -1,0 +1,338 @@
+.header {
+            padding: 15px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .logo img {
+            height: 40px;
+        }
+        .contact-info {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .contact-info :hover{
+            color: red;
+        }
+        .contact-info .bi {
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+        .search-bar {
+            background-color: rgb(220, 218, 218);
+            border-radius: 5px;
+            padding: 5px;
+        }
+        .search-bar .form-select {
+            background-color: transparent;
+            border: none;
+            width: 70px;
+            cursor: pointer;
+        }
+        .search-bar .form-control {
+            background-color: transparent;
+            border: none;
+        }
+        .search-bar .input-group-text {
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .user-actions .nav-link {
+            display: flex;
+            align-items: center;
+            color: #000;
+            position: relative;
+        }
+        .nav-link:hover{
+            color:red;
+        }
+        .user-actions .nav-link .bi {
+            font-size: 1.5rem;
+            margin-right: 5px;
+        }
+        .user-actions .nav-link .badge {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            font-size: 0.75rem;
+        }
+        .dropdown-toggle::after {
+            display: none;
+        }
+
+          .nav-link {
+            padding: 10px 15px;
+            color: black;
+            font-weight: 500;
+            font-size:14px;
+        }
+
+         .contact-container {
+            padding: 50px ;
+            text-align: center;
+        }
+        .contact-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .contact-info{
+            color:rgb(88, 88, 88);
+        }
+        .contact-info a {
+            text-decoration: underline;
+            color: black;
+        }
+        .social-icons a {
+            font-size: 1rem;
+            color: black;
+            margin: 10px;
+        }
+        .live-chat-link {
+            position: relative;
+            padding-left: 20px;
+        }
+        .live-chat-link::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-40%);
+            width: 8px;
+            height: 8px;
+            background-color: #28a745;
+            border-radius: 50%;
+        }
+
+
+
+          .nav-link {
+            padding: 10px 15px;
+            color: black;
+            font-weight: 500;
+            font-size:14px;
+        }
+
+        .nav-link:hover {
+            color: red;
+        }
+
+        .navbar {
+            border-bottom: 1px solid rgb(227, 226, 226);
+        }
+
+        .dropdown-toggle::after {
+            margin-left: 0.5rem;
+            margin-right: 3rem;
+        }
+        
+
+        .contact-container {
+            padding: 50px ;
+            text-align: center;
+        }
+        .contact-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .contact-info{
+            color:rgb(88, 88, 88);
+        }
+        .contact-info a {
+            text-decoration: underline;
+            color: black;
+        }
+        .social-icons a {
+            font-size: 1rem;
+            color: black;
+            margin: 10px;
+        }
+        .live-chat-link {
+            position: relative;
+            padding-left: 20px;
+        }
+        .live-chat-link::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-40%);
+            width: 8px;
+            height: 8px;
+            background-color: #28a745;
+            border-radius: 50%;
+        }
+
+         .contact-form-container {
+            width:1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+        }
+        .form-control {
+            background-color: rgb(213, 213, 219);
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .btn-custom {
+            background-color: black;
+            color: white;
+            padding: 15px 30px;
+            font-weight: 600;
+            border-radius: 8px;
+            width: 100%;
+            border: none;
+        }
+        .btn-custom:hover {
+            background-color: red;
+        }
+
+
+         .map-container {
+            margin: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+         }
+
+
+          body {
+            background-color: white;
+        }
+        .store-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        .store-card img {
+            width: 100%;
+            height: 250px; 
+            object-fit: cover;
+        }
+        .store-card-body {
+            padding: 20px;
+        }
+        .store-card-body h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .store-card-body p {
+            font-size: 1rem;
+            color: rgb(19, 19, 19);
+            margin-bottom: 0;
+        }
+
+
+         .footer-dark {
+            background-color: rgb(26, 25, 25);
+            color: rgb(209, 208, 208);
+            padding: 50px ;
+            font-size: 0.9rem;
+        }
+        .footer-dark a {
+            color: rgb(209, 208, 208);
+            text-decoration: none;
+        }
+        .footer-dark a:hover {
+            color: red;
+        }
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: rgb(209, 208, 208);
+            margin-bottom: 20px;
+        }
+        .footer-contact-info p {
+            margin-bottom: 5px;
+        }
+        .footer-contact-info h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        .footer-heading {
+            color: rgb(209, 208, 208);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .footer-links li {
+            list-style: none;
+            margin-bottom: 10px;
+        }
+        .mt-4:hover{
+            color:red;
+            cursor:pointer;
+        }
+        .social-icons a {
+            font-size: 1.5rem;
+            margin-right: 8px;
+            color: #ccc;
+        }
+        .social-icons a:hover {
+            color: red;
+        }
+        .newsletter-input {
+            background-color: rgb(26, 25, 25);
+            border: 1px solid #555;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            width: calc(100% - 40px);
+        }
+        .newsletter-input::placeholder {
+            color: #888;
+        }
+        .newsletter-button {
+            background-color: transparent;
+            border: none;
+            color: rgb(227, 226, 226);
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .footer-bottom-section {
+            background-color: rgb(26, 25, 25);
+            padding: 20px ;
+            border: 1px solid rgb(212, 211, 211);
+        }
+        .support-box {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+        .support-box i {
+            font-size: 2rem;
+            margin-right: 15px;
+            color: white;
+        }
+        .support-box h5 {
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            margin: 0;
+        }
+        .support-box a {
+            font-weight: 400;
+            color: white;
+            text-decoration: underline;
+        }
+        .support-box a:hover {
+            color: #fff;
+        }
+        .footer-copyright {
+            background-color: black;
+            padding: 15px 0;
+            color: #ccc;
+            font-size: 0.8rem;
+        }
+        .payment-icons img {
+            height: 30px;
+            margin-left: 5px;
+        }
